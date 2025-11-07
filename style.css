@@ -1,0 +1,72 @@
+.hero {
+    background: url('images/machine.jpeg') no-repeat center center/cover;
+    height: 40vh;
+    position: relative;
+    text-align: center;
+    justify-content: center;
+    color: black;
+    margin-bottom: 10;
+    place-items: center;
+}
+* {
+    margin-top: 0;
+    font-family: 'poppins', sans-serif;
+    box-sizing: border-box;
+}
+.overlay {
+    text-align: center;
+    justify-content: center;
+    padding: 0 20px;
+    display: flex;
+}
+.overlay h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+.overlay p {
+    font-size: 1.2rem;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    color: black;
+    justify-content: center;
+
+}
+footer {
+    background: #222;
+    color: antiquewhite;
+    padding: 20px;
+    text-align: center;
+}
+#prices  {
+    list-style: none;
+    font-size: 18px;
+}
+.hero p {
+    font-size: 1.1srem;
+}
+ul img {
+    width: 200px;
+    height: 200px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px black;
+    margin-bottom: 1.2rem;
+}
+#prices {
+    background-color: grey;
+    font-weight: normal;
+}
+li {
+    font-family: 'Times New Roman', serif;
+    
+}
+p {
+    font-style: italic;
+    
+    font-size: small;
+    width: 200px;
+    margin-left: 20px;
+}
+
+    
+    
